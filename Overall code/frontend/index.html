@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Deep Learning-Based Sentiment Analysis in English Literature</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Deep Learning-Based Sentiment Analysis in English Literature</h1>
+      <p class="subtitle">Attention-based LSTM and hybrid deep learning for literary review sentiment</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card input-card">
+      <h2>Input</h2>
+      <form id="sentiment-form">
+        <label for="review-text">Literary Review / Paragraph / Excerpt<span class="required">*</span></label>
+        <textarea id="review-text" rows="6" placeholder="Paste or type an English literary review, paragraph, or excerpt here..." required></textarea>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="length-type">Review Length Type (Optional)</label>
+            <select id="length-type">
+              <option value="">Select...</option>
+              <option value="short">Short</option>
+              <option value="medium">Medium</option>
+              <option value="long">Long</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="rating">Rating (1–5, Optional)</label>
+            <input type="number" id="rating" min="1" max="5" placeholder="e.g. 4" />
+          </div>
+        </div>
+
+        <button type="submit" id="analyze-btn">Analyze Sentiment</button>
+        <p id="status-message" class="status-message"></p>
+      </form>
+    </section>
+
+    <section class="card output-card">
+      <h2>Output</h2>
+      <div id="output-content" class="output-content">
+        <p class="placeholder">Results will appear here after analysis.</p>
+      </div>
+      <div id="model-info" class="model-info"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Final Year Project · Conference-ready demo inspired by <span class="paper-title">“Deep Learning-Based Sentiment Analysis in English Literature”</span> [`file:///c%3A/Users/shabn/OneDrive/Documents/Final%20Paper.pdf`]</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
